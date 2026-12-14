@@ -1,1 +1,1 @@
-"# Avito ds bootcamp recsys" 
+# Avito ds bootcamp recsys
